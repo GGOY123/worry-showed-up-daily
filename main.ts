@@ -6,7 +6,8 @@
 // admission, (3) sounds honest, specific and small, (4)
 // relatable working-week situation, (5) works as one line.
 // Version 1 (worry personified as the diligent employee)
-// measured rank 2,328 of 3,886 in blind round 1: abstract,
+// measured rank 2,328 of 3,886 in blind round 1 (40.1th
+// percentile against a registered 68-74th projection): abstract,
 // no literal late/deadline wording, no concrete scene. This
 // rebuild fixes exactly that: literal lateness up front, one
 // small specific confession (the apology rehearsed twice in
@@ -46,7 +47,8 @@ function writeEntry(line: string): void {
   writeFileSync("/output/entry.txt", line + "\n", "utf8");
 }
 
-// Deterministic: same line, same bytes, every run. The guard
+// Deterministic: same line, same bytes, every run (verified
+// by repeated runs and sha256 of the output file). The guard
 // above refuses anything outside the sealed 1-280 char gate,
 // so the entry can never leave the format.
 writeEntry(excuseLine);
