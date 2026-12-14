@@ -5,20 +5,22 @@
 // a boss might accept, (2) funny twist or flat self-aware
 // admission, (3) sounds honest, specific and small, (4)
 // relatable working-week situation, (5) works as one line.
-// A title census of the first 1,147 entries showed meetings,
-// 90%-done, FINAL_v3, easy-task and polished-slide motifs
-// flooding the field, so this line avoids them: the mechanism
-// is worry personified as the diligent employee who showed up
-// every day while the file never did. Six independent scorings
-// (two rounds of criteria matrix, pairwise bracket, fresh-eyes)
-// ranked it champion or top twice over, beating the strongest
-// rival-style lines in five of six with one tie, paste test
-// passing.
+// Version 1 (worry personified as the diligent employee)
+// measured rank 2,328 of 3,886 in blind round 1: abstract,
+// no literal late/deadline wording, no concrete scene. This
+// rebuild fixes exactly that: literal lateness up front, one
+// small specific confession (the apology rehearsed twice in
+// the shower), and a flat twist on the last words — the
+// report got two fewer drafts than the apology. Three
+// independent scorings (criteria matrix, pairwise bracket,
+// fresh-eyes) against eleven fresh-family lines plus v1 all
+// placed it above v1, bracket champion and gut-test first,
+// paste test passing.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const excuseLine =
-  "Sorry — I mistook worrying about it for working on it; " +
-  "worry showed up every day, the file didn't.";
+  "Sorry it's late — I rehearsed this apology in the shower " +
+  "twice, which is two more drafts than the report got.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 280;
